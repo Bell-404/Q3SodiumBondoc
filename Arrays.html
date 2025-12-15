@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+    <html>
+
+        <script>
+            /* Creating arrays from DOM Methods */
+            let arr1 = document.getElementsByTagName('p'); // HTMLCollection
+
+            let text = "What's up madlang people?";
+            let arr2 = text.split(" "); // Array
+            document.write(arr2, "<br>");
+
+
+            const cats = ['Puspin',,,'Persian','Ragdoll',,];
+            for (i in cats) {
+                document.write(cats[i], "<br>", "<br>");
+            }
+            // Create objects
+            const cat = {
+                breed: 'Persian',
+                fcolor: "white",
+                ecolor: "blue",
+            }
+            cat.age="2 years"
+            delete cat.fcolor;
+
+            for (j in cat) {
+                document.write(j, ": ", cat[j], "<br>");
+            }
+        </script>
+
+    </html>
